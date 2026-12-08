@@ -1,0 +1,810 @@
+/**
+ * 顶部红色背景区域
+ */
+.goods-search-header {
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 50%, #B22222 100%);
+    padding: 20rpx 30rpx 0;
+    padding-top: calc(var(--status-bar-height) + 20rpx);
+}
+.search-header-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80rpx;
+}
+.search-header-title .title-text {
+    color: #fff;
+    font-size: 36rpx;
+    font-weight: bold;
+}
+.search-header-title .back-btn {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: 28rpx;
+}
+.search-header-bar {
+    padding-top: 10rpx;
+}
+.search-header-bar .top-search-input {
+    padding-right: 0;
+}
+.search-header-tabs {
+    margin-top: 16rpx;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 12rpx;
+    padding: 6rpx 0;
+}
+.search-header-tabs .tab-item-wrap {
+    position: relative;
+}
+.search-header-tabs .tab-item {
+    flex: 1;
+    height: 64rpx;
+    line-height: 64rpx;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 28rpx;
+    position: relative;
+}
+.search-header-tabs .tab-item.tab-active {
+    color: #fff;
+    font-weight: bold;
+}
+.search-header-tabs .tab-item.tab-active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60rpx;
+    height: 4rpx;
+    background-color: #fff;
+    border-radius: 2rpx;
+}
+
+
+.training-drug-score {
+    
+    color: #be08b5;
+}
+
+
+
+
+/**
+ * 顶部搜索
+ */
+.top-search-input {
+    padding-right: 80rpx;
+}
+.top-search-right {
+    top: 20rpx;
+    right: 20rpx;
+}
+.top-search-submit {
+    line-height: 66rpx;
+    height: 66rpx;
+}
+.top-search-right .badge-icon {
+    top: -4px;
+    right: 10rpx;
+}
+
+
+
+/* 搜索框（移植自 entry.vue） */
+.search-wrap {
+    display: flex;
+    align-items: center;
+    padding: 10rpx 0;
+    background: transparent;
+}
+.search-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: #f5f7fa;
+    border-radius: 36rpx;
+    padding: 0 24rpx;
+    height: 72rpx;
+}
+.search-icon {
+    font-size: 30rpx;
+    margin-right: 12rpx;
+    color: #999;
+}
+.search-input {
+    flex: 1;
+    font-size: 28rpx;
+    color: #333;
+    height: 72rpx;
+    line-height: 72rpx;
+}
+.search-clear {
+    font-size: 28rpx;
+    color: #999;
+    padding: 8rpx;
+}
+.search-btn {
+    margin-left: 16rpx;
+    padding: 0 28rpx;
+    height: 72rpx;
+    line-height: 72rpx;
+    background: linear-gradient(135deg, #1677ff, #4096ff);
+    color: #fff;
+    font-size: 28rpx;
+    border-radius: 36rpx;
+    box-shadow: 0 4rpx 12rpx rgba(22, 119, 255, 0.25);
+}
+
+/* 店员搜索结果（移植自 entry.vue） */
+.member-list {
+    background: #fff;
+    padding: 0 24rpx;
+    max-height: 600rpx;
+    overflow-y: auto;
+}
+.member-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24rpx 0;
+    border-bottom: 1rpx solid #f0f0f0;
+}
+.member-item:last-child {
+    border-bottom: none;
+}
+.member-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.member-name {
+    font-size: 30rpx;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 8rpx;
+}
+.member-dept {
+    font-size: 24rpx;
+    color: #999;
+}
+.member-select {
+    padding: 10rpx 28rpx;
+    background: linear-gradient(135deg, #1677ff, #4096ff);
+    color: #fff;
+    font-size: 26rpx;
+    border-radius: 28rpx;
+}
+
+/**
+* 排序导航
+*/
+.nav-sort-content .item {
+    height: 80rpx;
+    line-height: 80rpx;
+    width: calc(20% - 33.33rpx);
+}
+.nav-sort-content .item .icon {
+    width: 26rpx;
+    height: 26rpx !important;
+}
+.screening-submit,
+.show-type-submit {
+    width: 46rpx;
+    height: 46rpx !important;
+    top: 20rpx;
+}
+.screening-submit {
+    right: 82rpx;
+}
+.show-type-submit {
+    right: 16rpx;
+}
+
+/**
+* 商品列表
+*/
+.scroll-box {
+    height: calc(100vh - 460rpx);
+}
+.data-list .item {
+    width: calc(50% - 10rpx);
+}
+.data-list .item:nth-child(2n) {
+    float: right;
+}
+.data-list .item:nth-child(2n+1) {
+    float: left;
+}
+.data-list .item .goods-img {
+    width: 100%;
+    height: 380rpx !important;
+}
+
+/**
+* 条件
+*/
+.search-map {
+    height: calc(100vh - 160rpx);
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.search-map,
+.search-map .search-submit {
+    width: 660rpx;
+}
+.map-keywords {
+    padding: 0 20rpx;
+    line-height: 66rpx;
+    height: 66rpx;
+    font-size: 26rpx;
+    box-sizing: border-box;
+}
+.map-nav text:first-child {
+    font-weight: bold;
+}
+.map-nav .arrow-bottom {
+    top: 0;
+    right: 10rpx;
+    padding-right: 46rpx;
+}
+.map-item {
+    line-height: 66rpx;
+}
+.map-content {
+    line-height: 60rpx;
+}
+.map-content .item {
+    margin-bottom: 20rpx;
+}
+.map-text-item .item,
+.map-images-text-item .item {
+    padding: 0 15rpx;
+    border: 1px solid transparent;
+}
+.map-images-text-item .item {
+    vertical-align: middle;
+    border: 1px solid #eee;
+    width: 150rpx;
+    height: 72rpx;
+    line-height: 72rpx;
+}
+.map-images-text-item .item image {
+    width: 150rpx;
+    height: calc(100% - 8rpx);
+    display: block;
+    margin: 0 auto;
+    margin-top: 4rpx;
+}
+.search-map .search-submit {
+    left: 0;
+    bottom: 0;
+}
+.search-map .search-submit button {
+    height: 80rpx;
+    line-height: 80rpx;
+}
+
+/**
+* 品牌基础信息
+*/
+.brand-info {
+    height: 160rpx;
+}
+.brand-info image,
+.brand-info .info-logo-empty {
+    width: 300rpx;
+    height: 130rpx;
+    border: 1px solid #eee;
+}
+.brand-info .info-logo-empty {
+    line-height: 130rpx;
+    font-weight: bold;
+}
+.brand-info .info-right {
+    width: calc(100% - 330rpx);
+}
+.brand-info .info-name {
+    line-height: 56rpx;
+    font-weight: bold;
+}
+.brand-info .info-desc {
+    font-size: 28rpx;
+    line-height: 40rpx;
+    min-height: 80rpx;
+}
+
+/**
+ * 商品练习
+ */
+.practice-page {
+    padding: 20rpx 30rpx;
+    min-height: calc(100vh - 500rpx);
+    background-color: #f5f5f5;
+}
+.practice-score-card {
+    background: linear-gradient(135deg, #FFB6B6 0%, #FFA5A5 100%);
+    border-radius: 16rpx;
+    padding: 30rpx;
+    margin-bottom: 20rpx;
+    text-align: center;
+}
+.practice-score-title {
+    color: #fff;
+    font-size: 30rpx;
+    font-weight: bold;
+    margin-bottom: 20rpx;
+}
+.practice-score-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16rpx;
+}
+.practice-score-item {
+    display: flex;
+    align-items: baseline;
+}
+.practice-score-value {
+    color: #fff;
+    font-size: 60rpx;
+    font-weight: bold;
+    margin-right: 10rpx;
+}
+.practice-score-label {
+    color: #fff;
+    font-size: 26rpx;
+}
+.practice-score-divider {
+    width: 2rpx;
+    height: 40rpx;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 0 30rpx;
+}
+.practice-score-tip {
+    color: #fff;
+    font-size: 24rpx;
+    opacity: 0.8;
+}
+.practice-question-card {
+    background-color: #fff;
+    border-radius: 16rpx;
+    padding: 30rpx;
+}
+.practice-question-title {
+    font-size: 30rpx;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30rpx;
+    line-height: 44rpx;
+}
+.practice-options {
+    margin-bottom: 30rpx;
+}
+.practice-option-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 24rpx 20rpx;
+    border: 2rpx solid #e0e0e0;
+    border-radius: 12rpx;
+    margin-bottom: 16rpx;
+    transition: all 0.2s;
+}
+.practice-option-item.practice-option-selected {
+    border-color: #8B1A1A;
+    background-color: #FFF5F5;
+}
+.practice-option-item.practice-option-correct {
+    border-color: #52c41a;
+    background-color: #f6ffed;
+}
+.practice-option-item.practice-option-wrong {
+    border-color: #ff4d4f;
+    background-color: #fff2f0;
+}
+.practice-option-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48rpx;
+    height: 48rpx;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    color: #666;
+    font-size: 26rpx;
+    font-weight: bold;
+    margin-right: 20rpx;
+    flex-shrink: 0;
+}
+.practice-option-item.practice-option-selected .practice-option-label {
+    background-color: #8B1A1A;
+    color: #fff;
+}
+.practice-option-item.practice-option-correct .practice-option-label {
+    background-color: #52c41a;
+    color: #fff;
+}
+.practice-option-item.practice-option-wrong .practice-option-label {
+    background-color: #ff4d4f;
+    color: #fff;
+}
+.practice-option-text {
+    flex: 1;
+    font-size: 28rpx;
+    color: #333;
+    line-height: 40rpx;
+}
+.practice-next-row {
+    text-align: center;
+}
+.practice-next-btn {
+    background-color: #8B1A1A !important;
+    color: #fff !important;
+    font-size: 30rpx !important;
+    border-radius: 50rpx !important;
+    padding: 0 80rpx !important;
+    height: 80rpx !important;
+    line-height: 80rpx !important;
+}
+.practice-next-btn[disabled] {
+    background-color: #ccc !important;
+    color: #fff !important;
+}
+.practice-loading {
+    padding: 100rpx 0;
+    color: #999;
+    font-size: 28rpx;
+}
+
+/**
+ * 拿药训练界面样式
+ */
+.training-page {
+    padding: 20rpx 30rpx;
+    min-height: calc(100vh - 500rpx);
+    background-color: #f5f5f5;
+}
+
+/* 平均分卡片 */
+.training-score-card {
+    background: linear-gradient(135deg, #FFD0D0 0%, #FFBCBC 50%, #FFA5A5 100%);
+    border-radius: 20rpx;
+    padding: 40rpx 30rpx;
+    margin-bottom: 30rpx;
+    position: relative;
+    overflow: hidden;
+}
+.training-score-card::before {
+    content: '';
+    position: absolute;
+    top: -40rpx;
+    right: -40rpx;
+    width: 200rpx;
+    height: 200rpx;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+}
+.training-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30rpx;
+    position: relative;
+    z-index: 1;
+}
+.training-card-title {
+    font-size: 30rpx;
+    font-weight: bold;
+    color: #8B1A1A;
+}
+.training-rank-link {
+    font-size: 26rpx;
+    color: #8B1A1A;
+    padding: 6rpx 20rpx;
+    border: 2rpx solid #8B1A1A;
+    border-radius: 30rpx;
+}
+.training-score-circle {
+    width: 220rpx;
+    height: 220rpx;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF0F0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20rpx auto;
+    box-shadow: 0 8rpx 30rpx rgba(139, 26, 26, 0.15);
+    position: relative;
+    z-index: 1;
+}
+.training-score-num {
+    font-size: 90rpx;
+    font-weight: bold;
+    color: #8B1A1A;
+}
+.training-rank-info {
+    margin-top: 30rpx;
+    position: relative;
+    z-index: 1;
+}
+.training-rank-item {
+    font-size: 28rpx;
+    color: #8B1A1A;
+    text-align: center;
+    margin-bottom: 10rpx;
+}
+.training-rank-num {
+    font-size: 32rpx;
+    font-weight: bold;
+    color: #D4380D;
+}
+
+/* 提示文字 */
+.training-tip-text {
+    font-size: 28rpx;
+    color: #333;
+    text-align: center;
+    margin-bottom: 50rpx;
+    padding: 0 20rpx;
+}
+.training-tip-num {
+    font-weight: bold;
+    color: #8B1A1A;
+    font-size: 34rpx;
+}
+
+/* 开始训练按钮 */
+.training-start-btn {
+    width: 340rpx;
+    height: 340rpx;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 50%, #B22222 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 60rpx auto;
+    box-shadow: 0 12rpx 40rpx rgba(139, 26, 26, 0.3);
+    transition: transform 0.2s;
+}
+.training-start-btn:active {
+    transform: scale(0.96);
+}
+.training-start-text {
+    color: #fff;
+    font-size: 36rpx;
+    font-weight: bold;
+    letter-spacing: 6rpx;
+}
+
+/* 训练进度条 */
+.training-progress-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-radius: 12rpx;
+    padding: 20rpx 30rpx;
+    margin-bottom: 20rpx;
+}
+.training-progress-text {
+    font-size: 28rpx;
+    color: #333;
+    font-weight: bold;
+}
+.training-progress-num {
+    font-size: 26rpx;
+    color: #666;
+}
+.training-progress-score {
+    color: #D4380D;
+    font-weight: bold;
+    font-size: 30rpx;
+}
+
+/* 训练题目卡片 */
+.training-question-card {
+    background-color: #fff;
+    border-radius: 16rpx;
+    padding: 30rpx;
+}
+.training-question-title {
+    font-size: 30rpx;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30rpx;
+    line-height: 44rpx;
+}
+
+/* 拿药训练-计时条 */
+.training-timer-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 100%);
+    border-radius: 16rpx;
+    padding: 24rpx 30rpx;
+    margin-bottom: 20rpx;
+    box-shadow: 0 6rpx 20rpx rgba(139, 26, 26, 0.25);
+}
+.training-timer-num {
+    font-size: 56rpx;
+    font-weight: bold;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 4rpx;
+}
+.training-timer-btns {
+    display: flex;
+    gap: 16rpx;
+}
+.training-timer-btn {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    font-size: 28rpx;
+    padding: 12rpx 30rpx;
+    border-radius: 40rpx;
+    border: 2rpx solid rgba(255, 255, 255, 0.5);
+}
+
+/* 拿药训练-滚动列表 */
+.training-scroll {
+    height: calc(100vh - 520rpx);
+}
+
+/* 拿药训练-药品列表 */
+.training-drug-list {
+    padding-bottom: 20rpx;
+}
+.training-drug-item {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 16rpx;
+    padding: 24rpx 30rpx;
+    margin-bottom: 16rpx;
+    box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.04);
+    border: 2rpx solid transparent;
+    transition: all 0.2s;
+}
+.training-drug-item.training-drug-picked {
+    border-color: #8B1A1A;
+    background-color: #FFF5F5;
+}
+.training-drug-info {
+    flex: 1;
+    min-width: 0;
+}
+.training-drug-name {
+    font-size: 30rpx;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8rpx;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.training-drug-picked .training-drug-name {
+    color: #8B1A1A;
+}
+.training-drug-factory {
+    font-size: 24rpx;
+    color: #666;
+    margin-bottom: 6rpx;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.training-drug-spec {
+    font-size: 24rpx;
+    color: #888;
+}
+.training-drug-price {
+    color: #D4380D;
+    font-weight: bold;
+    margin-left: 8rpx;
+}
+
+/* 拿药训练-购物车按钮 */
+.training-drug-cart {
+    width: 80rpx;
+    height: 80rpx;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20rpx;
+    flex-shrink: 0;
+    transition: all 0.2s;
+    box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+.training-drug-cart.training-drug-cart-active {
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 100%);
+    box-shadow: 0 4rpx 16rpx rgba(139, 26, 26, 0.4);
+}
+.training-drug-cart-icon {
+    font-size: 44rpx;
+    color: #999;
+    font-weight: bold;
+    line-height: 1;
+}
+.training-drug-cart-active .training-drug-cart-icon {
+    color: #fff;
+}
+
+/* 拿药训练-底部提交栏 */
+.training-submit-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 20rpx 30rpx;
+    padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.08);
+    z-index: 10;
+}
+.training-picked-tip {
+    font-size: 28rpx;
+    color: #666;
+}
+.training-picked-num {
+    color: #8B1A1A;
+    font-weight: bold;
+    font-size: 34rpx;
+}
+.training-submit-btn {
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 50%, #B22222 100%);
+    color: #fff;
+    font-size: 30rpx;
+    font-weight: bold;
+    padding: 20rpx 60rpx;
+    border-radius: 50rpx;
+    box-shadow: 0 6rpx 20rpx rgba(139, 26, 26, 0.3);
+}
+
+/* 拿药训练-成绩结果 */
+.training-result-card {
+    background: linear-gradient(135deg, #FFD0D0 0%, #FFBCBC 50%, #FFA5A5 100%);
+    border-radius: 20rpx;
+    padding: 60rpx 40rpx;
+    text-align: center;
+    box-shadow: 0 8rpx 30rpx rgba(139, 26, 26, 0.15);
+}
+.training-result-title {
+    font-size: 36rpx;
+    font-weight: bold;
+    color: #8B1A1A;
+    margin-bottom: 30rpx;
+}
+.training-result-score {
+    font-size: 30rpx;
+    color: #8B1A1A;
+    margin-bottom: 20rpx;
+}
+.training-result-num {
+    font-size: 120rpx;
+    font-weight: bold;
+    color: #8B1A1A;
+    display: block;
+    margin: 20rpx 0;
+}
+.training-result-desc {
+    font-size: 28rpx;
+    color: #8B1A1A;
+    margin-bottom: 50rpx;
+}
+.training-result-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #8B1A1A 0%, #A52A2A 50%, #B22222 100%);
+    color: #fff;
+    font-size: 32rpx;
+    font-weight: bold;
+    padding: 24rpx 80rpx;
+    border-radius: 50rpx;
+    box-shadow: 0 6rpx 20rpx rgba(139, 26, 26, 0.3);
+}
